@@ -1,6 +1,153 @@
 {
   "quizzes": [
     {
+      "date": "2026-11-28",
+      "createdAt": "2026-11-28T17:58:18.336Z",
+      "datasetVersion": "e9ae1797f7227d91",
+      "questions": [
+        {
+          "id": "36-1",
+          "chapterId": 36,
+          "number": 1,
+          "text": "La risoluzione spettrale ottenibile con un FFT analyzer è definita come:",
+          "options": [
+            "la frequenza massima visualizzabile",
+            "la distanza in frequenza tra due campioni spettrali adiacenti",
+            "il numero totale di campioni acquisiti",
+            "l'ampiezza del segnale visualizzato"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "40-8",
+          "chapterId": 40,
+          "number": 8,
+          "text": "In un sensore capacitivo a variazione di area, la linearità della risposta ingresso-uscita è garantita perché:",
+          "options": [
+            "l'area è direttamente proporzionale alla tensione",
+            "il campo elettrico è costante",
+            "la capacità varia linearmente con l'area",
+            "il dielettrico si muove solidalmente con il misurando"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "36-6",
+          "chapterId": 36,
+          "number": 6,
+          "text": "Nel caso di un FFT analyzer, la decimazione numerica viene utilizzata per:",
+          "options": [
+            "ridurre la frequenza di campionamento senza alterare il segnale originale",
+            "aumentare la risoluzione temporale",
+            "amplificare il segnale in ingresso",
+            "convertire segnali digitali in analogici"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "24-4",
+          "chapterId": 24,
+          "number": 4,
+          "text": "Un impedenzimetro fornisce valori di:",
+          "options": [
+            "modulo e fase dell'impedenza",
+            "tensione e corrente",
+            "resistenza e induttanza",
+            "resistenza e capacità"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "6-7",
+          "chapterId": 6,
+          "number": 7,
+          "text": "La media della distribuzione ad U si trova solitamente:",
+          "options": [
+            "nel punto centrale dell'intervallo di definizione della distribuzione",
+            "negli estemi",
+            "fuori dagli estremi",
+            "a un terzo dell'intervallo"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "8-7",
+          "chapterId": 8,
+          "number": 7,
+          "text": "Il range del dataset osservato viene definito come:",
+          "options": [
+            "differenza tra la media e la deviazione standard",
+            "differenza tra il valore massimo e il valore minimo dei valori osservati",
+            "somma delle frequenze osservate",
+            "somma delle frequenze attese"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "25-2",
+          "chapterId": 25,
+          "number": 2,
+          "text": "Nella procedura di misurazione in un impedenzimetro numerico, l'uscita del voltmetro ad integrazione è ottenuta come:",
+          "options": [
+            "media geometrica dei segnali in ingresso",
+            "media aritmetica dei segnali in ingresso",
+            "valor medio del prodotto tra i segnali in ingresso al moltiplicatore",
+            "somma dei segnali in ingresso al moltiplicatore"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "12-10",
+          "chapterId": 12,
+          "number": 10,
+          "text": "La banda di misura dello strumento è rappresentata dall'intervallo di frequenze in cui la curva di risposta in modulo non esce da una fascia di tolleranza prefissata a:",
+          "options": [
+            "0 dB",
+            "100 dB",
+            "3 dB",
+            "3 kg"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "16-6",
+          "chapterId": 16,
+          "number": 6,
+          "text": "In una configurazione con voltmetro a monte, il voltmetro è collegato (considerando il verso dal generatore al resistore incognito):",
+          "options": [
+            "dopo l'amperometro",
+            "prima dell'amperometro",
+            "in parallelo all'amperometro",
+            "in serie all'amperometro"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "6-10",
+          "chapterId": 6,
+          "number": 10,
+          "text": "Nel caso di varianza pari a 16,  la corrispondente deviazione standard è uguale a:",
+          "options": [
+            "10",
+            "12",
+            "11",
+            "4"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        }
+      ]
+    },
+    {
       "date": "2026-11-27",
       "createdAt": "2026-11-27T19:22:16.716Z",
       "datasetVersion": "9c3b6c580795d94c",

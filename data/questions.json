@@ -1,6 +1,6 @@
 {
-  "version": "9c3b6c580795d94c",
-  "fetchedAt": "2026-11-27T19:22:16.596Z",
+  "version": "e9ae1797f7227d91",
+  "fetchedAt": "2026-11-28T17:58:18.193Z",
   "source": {
     "spreadsheetId": "1XmlmuLpJLPI6fA3J1K5GrW1TvbCxM5N3w6Ijs2ekg90",
     "sheetId": 0,
@@ -323,9 +323,9 @@
     {
       "id": 40,
       "title": "Sensori induttivi e capacitivi",
-      "questionCount": 0,
-      "available": false,
-      "status": "empty",
+      "questionCount": 10,
+      "available": true,
+      "status": "ready",
       "issues": []
     },
     {
@@ -5828,6 +5828,146 @@
         "si annulla perché le variazioni di resistenza si compensano"
       ],
       "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "40-1",
+      "chapterId": 40,
+      "number": 1,
+      "text": "La grandezza fisica che, variando a causa di uno spostamento meccanico, provoca una modifica dell'induttanza in un trasduttore a riluttanza variabile può essere:",
+      "options": [
+        "la tensione applicata all'avvolgimento",
+        "la frequenza del segnale di eccitazione",
+        "la distanza del traferro nel circuito magnetico",
+        "il valore efficace della corrente"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "40-2",
+      "chapterId": 40,
+      "number": 2,
+      "text": "Nei trasduttori induttivi, una riduzione della riluttanza magnetica del circuito si ottiene aumentando:",
+      "options": [
+        "la lunghezza del percorso magnetico",
+        "il numero di interruzioni d'aria (air gaps)",
+        "la sezione trasversale del nucleo ferromagnetico",
+        "la resistenza elettrica dell'avvolgimento"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "40-3",
+      "chapterId": 40,
+      "number": 3,
+      "text": "Secondo la legge di Faraday, l'aumento della velocità di variazione del flusso magnetico attraverso un circuito comporta:",
+      "options": [
+        "una diminuzione della forza magneto-motrice",
+        "una f.e.m. indotta proporzionalmente maggiore",
+        "una riduzione dell'induttanza",
+        "un aumento della riluttanza"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "40-4",
+      "chapterId": 40,
+      "number": 4,
+      "text": "Il principio di funzionamento di un LVDT si basa su:",
+      "options": [
+        "la variazione della corrente continua in un solenoide",
+        "l'accoppiamento capacitivo tra avvolgimenti",
+        "la variazione della mutua induttanza tra primario e secondari",
+        "il controllo della riluttanza tramite spostamenti radiali"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "40-5",
+      "chapterId": 40,
+      "number": 5,
+      "text": "In un LVDT, lo spostamento del nucleo determina una variazione:",
+      "options": [
+        "della tensione differenziale in uscita proporzionale alla posizione",
+        "della frequenza del segnale applicato al primario",
+        "dell'autoinduttanza dei secondari senza effetto sul segnale di uscita",
+        "della riluttanza totale mantenendo costante la f.e.m."
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "40-6",
+      "chapterId": 40,
+      "number": 6,
+      "text": "I sensori a correnti parassite rilevano spostamenti grazie alla:",
+      "options": [
+        "riduzione del campo elettrico nella bobina",
+        "variazione della capacità elettrica del sistema",
+        "modifica dell'impedenza della bobina dovuta a correnti indotte nel metallo",
+        "variazione della resistenza del conduttore primario"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "40-7",
+      "chapterId": 40,
+      "number": 7,
+      "text": "La sensibilità assoluta di un sensore capacitivo a variazione di distanza tra le armature è massima quando:",
+      "options": [
+        "le armature sono molto distanti",
+        "il dielettrico ha permittività nulla",
+        "le armature sono molto ravvicinate",
+        "la tensione applicata è elevata"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "40-8",
+      "chapterId": 40,
+      "number": 8,
+      "text": "In un sensore capacitivo a variazione di area, la linearità della risposta ingresso-uscita è garantita perché:",
+      "options": [
+        "l'area è direttamente proporzionale alla tensione",
+        "il campo elettrico è costante",
+        "la capacità varia linearmente con l'area",
+        "il dielettrico si muove solidalmente con il misurando"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "40-9",
+      "chapterId": 40,
+      "number": 9,
+      "text": "Nei sensori capacitivi a variazione di dielettrico, la sensibilità è funzione:",
+      "options": [
+        "della differenza tra le permittività relative dei materiali",
+        "dell'area complessiva delle armature",
+        "della lunghezza del cavo di collegamento",
+        "della frequenza del segnale di eccitazione"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "40-10",
+      "chapterId": 40,
+      "number": 10,
+      "text": "Nei sensori capacitivi cilindrici per misura di livello, la variazione della capacità totale è dovuta principalmente a:",
+      "options": [
+        "variazione della temperatura del contenitore",
+        "spostamento dell'armatura interna",
+        "cambiamento della costante dielettrica causato dalla variazione del livello del fluido",
+        "riduzione della tensione di alimentazione"
+      ],
+      "correctIndex": 2,
       "note": ""
     }
   ]
