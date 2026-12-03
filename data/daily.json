@@ -1,6 +1,153 @@
 {
   "quizzes": [
     {
+      "date": "2026-12-03",
+      "createdAt": "2026-12-03T12:19:40.604Z",
+      "datasetVersion": "76bbf3a1bb2bb698",
+      "questions": [
+        {
+          "id": "27-2",
+          "chapterId": 27,
+          "number": 2,
+          "text": "La risoluzione della misura di periodo per un contatore numerico dipende da:",
+          "options": [
+            "la frequenza del segnale di ingresso",
+            "la risoluzione del clock del contatore",
+            "l'ampiezza del segnale",
+            "il tipo di rilevatore di zero utilizzato"
+          ],
+          "correctIndex": 1,
+          "note": "da vedere bene"
+        },
+        {
+          "id": "24-7",
+          "chapterId": 24,
+          "number": 7,
+          "text": "Il generatore di segnale numerico presente nell'impedenzimetro:",
+          "options": [
+            "genera solo segnali a frequenza fissa",
+            "genera segnali sinusoidali di frequenza regolabile",
+            "non può variare la fase dei segnali",
+            "non è utilizzato per le misure di impedenza"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "14-8",
+          "chapterId": 14,
+          "number": 8,
+          "text": "Per realizzare una misura di corrente, si utilizza spesso:",
+          "options": [
+            "un voltmetro in parallelo",
+            "un amperometro in parallelo",
+            "un generatore di corrente",
+            "un amperometro in serie"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "33-6",
+          "chapterId": 33,
+          "number": 6,
+          "text": "La larghezza di banda di risoluzione (RBW) è utilizzata per:",
+          "options": [
+            "determinare la capacità del filtro di essere risoluto rispetto a segnali adiacenti",
+            "misurare l'ampiezza massima di un segnale",
+            "calcolare la frequenza intermedia",
+            "amplificare i segnali a bassa frequenza"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "19-8",
+          "chapterId": 19,
+          "number": 8,
+          "text": "Nel metodo della caduta di potenziale, per verificare che la variabilità introdotta dalla variazione della temperatura sia trascurabile, si stima:",
+          "options": [
+            "la media delle misure ripetute",
+            "la moda delle misure ripetute",
+            "la mediana delle misure ripetute",
+            "la deviazione standard delle misure ripetute"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "29-2",
+          "chapterId": 29,
+          "number": 2,
+          "text": "La funzione del controllo \"time base\" in un oscilloscopio è di:",
+          "options": [
+            "regolare l'ampiezza del segnale in ingresso",
+            "impostare i secondi per divisione visualizzati sullo schermo",
+            "amplificare il segnale di ingresso",
+            "ridurre il rumore del segnale"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "20-8",
+          "chapterId": 20,
+          "number": 8,
+          "text": "La quantizzazione uniforme suddivide il segnale in:",
+          "options": [
+            "intervalli di ampiezza costante",
+            "intervalli di ampiezza variabile",
+            "intervalli di tempo variabile",
+            "intervalli di frequenza costante"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "38-7",
+          "chapterId": 38,
+          "number": 7,
+          "text": "Quale caratteristica distingue i termistori NTC dai termistori PTC:",
+          "options": [
+            "i termistori NTC hanno una resistenza che aumenta all'aumentare della temperatura",
+            "i termistori PTC sono più sensibili alle basse temperature",
+            "i termistori NTC hanno una resistenza che diminuisce all'aumentare della temperatura",
+            "i termistori PTC hanno resistenza costante rispetto alla temperatura"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "9-4",
+          "chapterId": 9,
+          "number": 4,
+          "text": "L'analisi statistica di serie di osservazioni per valutare l'incertezza è definita come:",
+          "options": [
+            "metodologia di Tipo B",
+            "metodologia di Tipo C",
+            "metodologia di Tipo A",
+            "metodologia di Tipo D"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "21-10",
+          "chapterId": 21,
+          "number": 10,
+          "text": "Il campionamento di un segnale continuo nel tempo genera una sequenza:",
+          "options": [
+            "infinita di campioni",
+            "finita di campioni",
+            "continua di campioni",
+            "discontinua di campioni"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "createdAt": "2026-11-29T18:32:50.542Z",
       "datasetVersion": "e9ae1797f7227d91",

@@ -1,6 +1,6 @@
 {
-  "version": "e9ae1797f7227d91",
-  "fetchedAt": "2026-11-29T18:32:50.417Z",
+  "version": "76bbf3a1bb2bb698",
+  "fetchedAt": "2026-12-03T12:19:40.467Z",
   "source": {
     "spreadsheetId": "1XmlmuLpJLPI6fA3J1K5GrW1TvbCxM5N3w6Ijs2ekg90",
     "sheetId": 0,
@@ -331,25 +331,25 @@
     {
       "id": 41,
       "title": "Circuiti di condizionamento per sensori reattivi",
-      "questionCount": 0,
-      "available": false,
-      "status": "empty",
+      "questionCount": 10,
+      "available": true,
+      "status": "ready",
       "issues": []
     },
     {
       "id": 42,
       "title": "Sensori attivi",
-      "questionCount": 0,
-      "available": false,
-      "status": "empty",
+      "questionCount": 10,
+      "available": true,
+      "status": "ready",
       "issues": []
     },
     {
       "id": 43,
       "title": "I sistemi automatici di misura",
-      "questionCount": 0,
-      "available": false,
-      "status": "empty",
+      "questionCount": 10,
+      "available": true,
+      "status": "ready",
       "issues": []
     },
     {
@@ -5968,6 +5968,426 @@
         "riduzione della tensione di alimentazione"
       ],
       "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "41-1",
+      "chapterId": 41,
+      "number": 1,
+      "text": "Qual è la condizione di equilibrio di un ponte in corrente alternata:",
+      "options": [
+        "quando tutte le impedenze sono uguali",
+        "quando la corrente di ingresso è massima",
+        "quando la tensione di uscita è nulla",
+        "quando la capacità dei condensatori è zero"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "41-2",
+      "chapterId": 41,
+      "number": 2,
+      "text": "Per quale motivo si utilizzano impedenze pure in due rami del ponte:",
+      "options": [
+        "per aumentare la frequenza di funzionamento",
+        "per ottenere un bilanciamento automatico",
+        "per semplificare l'equilibratura del circuito",
+        "per rendere la tensione di uscita sempre nulla"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "41-3",
+      "chapterId": 41,
+      "number": 3,
+      "text": "Quale ponte è comunemente usato per la misura di induttanze incognite:",
+      "options": [
+        "ponte di Wheatstone",
+        "ponte di Kelvin",
+        "ponte di Maxwell-Wien",
+        "ponte di Graetz"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "41-4",
+      "chapterId": 41,
+      "number": 4,
+      "text": "Quale fenomeno fisico consente a un LVDT di rilevare lo spostamento del nucleo mobile:",
+      "options": [
+        "la variazione della costante dielettrica tra primario e secondari",
+        "la variazione della mutua induttanza tra primario e secondari",
+        "l'effetto Hall nel materiale ferromagnetico",
+        "la differenza di impedenza tra le bobine"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "41-5",
+      "chapterId": 41,
+      "number": 5,
+      "text": "Qual è la funzione del filtro passa basso nel circuito di condizionamento di un LVDT:",
+      "options": [
+        "sopprimere la componente continua dal segnale raddrizzato",
+        "convertire un segnale analogico in digitale",
+        "estrarre l'inviluppo del segnale modulato in ampiezza",
+        "amplificare il segnale in uscita per aumentarne la dinamica"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "41-6",
+      "chapterId": 41,
+      "number": 6,
+      "text": "Cosa consente di rilevare la direzione dello spostamento del nucleo in un LVDT:",
+      "options": [
+        "il modulo della tensione di uscita raddrizzata",
+        "il segnale di controllo del ponte di Graetz",
+        "lo sfasamento del segnale di uscita rispetto al segnale di eccitazione",
+        "il valore medio della tensione ai capi del primario"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "41-7",
+      "chapterId": 41,
+      "number": 7,
+      "text": "Quale relazione descrive il comportamento dell'amplificatore di carica collegato a un sensore capacitivo:",
+      "options": [
+        "la tensione di uscita è proporzionale alla variazione del guadagno del filtro RC",
+        "la tensione di uscita è direttamente proporzionale alla variazione della capacità di retroazione",
+        "la tensione di uscita è direttamente proporzionale alla carica trasferita e inversamente alla capacità di retroazione",
+        "la tensione di uscita ha una frequenza che dipende dalla capacità"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "41-8",
+      "chapterId": 41,
+      "number": 8,
+      "text": "In un ponte a deflessione impiegato con un sensore capacitivo differenziale, l'utilizzo di due impedenze variabili opposte serve a:",
+      "options": [
+        "massimizzare la capacità assoluta del sistema",
+        "eliminare il rumore termico e le componenti armoniche",
+        "ottenere una tensione di uscita costante",
+        "raddoppiare la sensibilità rispetto alla configurazione con singola impedenza variabile"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "41-9",
+      "chapterId": 41,
+      "number": 9,
+      "text": "L'impiego di un amplificatore di strumentazione nei circuiti a ponte per sensori capacitivi consente di:",
+      "options": [
+        "generare un'uscita simmetrica per pilotare attuatori a relè",
+        "aumentare la risposta in frequenza del sensore senza filtraggio",
+        "migliorare il rapporto segnale-rumore grazie all'elevata CMRR",
+        "ridurre la tensione di modo differenziale a valori inferiori al rumore"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "41-10",
+      "chapterId": 41,
+      "number": 10,
+      "text": "In un amplificatore di carica, la corrente che attraversa il condensatore del trasduttore è:",
+      "options": [
+        "interamente deviata verso l'alimentazione dell'op-amp",
+        "nulla, perché l'impedenza di ingresso è bassa",
+        "bilanciata da una corrente uguale e contraria nel condensatore sul terminale invertente",
+        "amplificata e inviata direttamente all'uscita"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "42-1",
+      "chapterId": 42,
+      "number": 1,
+      "text": "Il modello equivalente di un sensore attivo con generatore di corrente rappresenta:",
+      "options": [
+        "una resistenza in serie a un generatore di tensione",
+        "un'ammettenza in parallelo a un generatore di corrente",
+        "una capacità in serie a una sorgente di tensione costante",
+        "una corrente sinusoidale applicata a un carico induttivo"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "42-2",
+      "chapterId": 42,
+      "number": 2,
+      "text": "La caratteristica distintiva di un sensore attivo rispetto a uno passivo è:",
+      "options": [
+        "la dipendenza dal segnale in uscita per l'alimentazione interna",
+        "la capacità di amplificare autonomamente il segnale",
+        "la generazione del segnale di uscita senza alimentazione esterna",
+        "la necessità di un preamplificatore esterno"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "42-3",
+      "chapterId": 42,
+      "number": 3,
+      "text": "La tensione generata da una termocoppia è funzione diretta:",
+      "options": [
+        "della temperatura assoluta del giunto caldo",
+        "della differenza di temperatura tra giunto caldo e freddo",
+        "del coefficiente di Peltier del materiale",
+        "della corrente che attraversa il circuito"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "42-4",
+      "chapterId": 42,
+      "number": 4,
+      "text": "Il principale motivo per cui il circuito della termocoppia è lasciato aperto è:",
+      "options": [
+        "evitare la polarizzazione inversa del sensore",
+        "impedire il cortocircuito tra i due giunti",
+        "prevenire l'effetto Peltier che altera la misura",
+        "garantire un'adeguata dissipazione termica"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "42-5",
+      "chapterId": 42,
+      "number": 5,
+      "text": "Il potere termoelettrico di una termocoppia rappresenta:",
+      "options": [
+        "il prodotto tra la f.e.m. e la resistenza interna",
+        "la capacità di una giunzione di assorbire calore",
+        "la variazione di f.e.m. per grado Celsius di differenza di temperatura",
+        "l'energia termica dissipata durante la misura"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "42-6",
+      "chapterId": 42,
+      "number": 6,
+      "text": "L'effetto piezoelettrico diretto consiste nella:",
+      "options": [
+        "deformazione meccanica indotta da un campo magnetico",
+        "generazione di carica in risposta a una sollecitazione meccanica",
+        "variazione di resistenza per effetto della pressione",
+        "propagazione di onde elastiche nei semiconduttori"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "42-7",
+      "chapterId": 42,
+      "number": 7,
+      "text": "Il circuito di condizionamento di un sensore piezoelettrico:",
+      "options": [
+        "amplifica in corrente il segnale proveniente dal trasduttore",
+        "converte la carica generata in una tensione misurabile",
+        "elimina completamente il rumore di fondo del segnale",
+        "misura direttamente la corrente in uscita dal cristallo"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "42-8",
+      "chapterId": 42,
+      "number": 8,
+      "text": "La sensibilità elettrica di un sistema piezoelettrico dipende da:",
+      "options": [
+        "la temperatura operativa e la massa del trasduttore",
+        "la velocità di risposta del cristallo piezoelettrico",
+        "il valore della costante piezoelettrica",
+        "l'intensità del campo magnetico applicato"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "42-9",
+      "chapterId": 42,
+      "number": 9,
+      "text": "La tensione di Hall si genera quando:",
+      "options": [
+        "un campo elettrico attraversa un cristallo orientato",
+        "una corrente attraversa un materiale immerso in un campo magnetico perpendicolare",
+        "una variazione di temperatura produce una corrente in un semiconduttore",
+        "una corrente alternata viene applicata a una bobina in ferro"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "42-10",
+      "chapterId": 42,
+      "number": 10,
+      "text": "I sensori Hall per rilevare la posizione del rotore nei motori BLDC:",
+      "options": [
+        "operano misurando la temperatura dei magneti permanenti",
+        "si posizionano sul rotore e generano segnali analogici sinusoidali",
+        "rilevano la polarità dei poli magnetici generando sequenze digitali",
+        "controllano la tensione di fase generata durante la rotazione"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "43-1",
+      "chapterId": 43,
+      "number": 1,
+      "text": "Un sistema automatico di misura viene definito come:",
+      "options": [
+        "un dispositivo che monitora esclusivamente processi manuali",
+        "un sistema che esegue una procedura di misura complessa senza intervento umano",
+        "un sistema che richiede l'intervento costante di un operatore",
+        "un sistema che richiede una regolazione continua da parte dell'operatore"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "43-2",
+      "chapterId": 43,
+      "number": 2,
+      "text": "Il nodo di misura include:",
+      "options": [
+        "sensori, trasduttori, condizionamento del segnale e interfacce di comunicazione",
+        "solo i sensori di rilevamento",
+        "un sistema di misura non collegato ad altri dispositivi",
+        "un trasduttore senza alcuna unità di elaborazione"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "43-3",
+      "chapterId": 43,
+      "number": 3,
+      "text": "Un vantaggio dei nodi di misura nei sistemi distribuiti è:",
+      "options": [
+        "la riduzione della precisione per migliorare la velocità",
+        "la gestione autonoma senza connettività",
+        "la capacità di trasmettere dati a sistemi centrali per l'elaborazione",
+        "l'assenza di interfacce di comunicazione"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "43-4",
+      "chapterId": 43,
+      "number": 4,
+      "text": "I sistemi automatici di misura vengono impiegati per:",
+      "options": [
+        "eseguire esclusivamente misure di precisione",
+        "ridurre la qualità del risultato finale",
+        "aumentare il tempo di misura",
+        "semplificare processi di misura e aumentare l'affidabilità"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "43-5",
+      "chapterId": 43,
+      "number": 5,
+      "text": "l multiplexer (MUX) in un sistema di misura è utilizzato per:",
+      "options": [
+        "amplificare il segnale in ingresso",
+        "selezionare il canale da cui prelevare il dato di misura",
+        "convertire segnali digitali in analogici",
+        "trasmettere segnali su lunghe distanze"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "43-6",
+      "chapterId": 43,
+      "number": 6,
+      "text": "L'introduzione di memorie condivise nei sistemi di misura consente:",
+      "options": [
+        "di aumentare il numero di componenti necessari per il sistema",
+        "di archiviare dati solo localmente",
+        "di semplificare i circuiti di alimentazione",
+        "di centralizzare l'archiviazione dei dati riducendo la necessità di memorie separate"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "43-7",
+      "chapterId": 43,
+      "number": 7,
+      "text": "In un sistema di misura per più grandezze fisiche, il campionamento sincronizzato è utile per:",
+      "options": [
+        "evitare l'uso di amplificatori",
+        "garantire la coerenza temporale tra le misure raccolte da più sensori",
+        "migliorare la trasmissione di dati a lungo raggio",
+        "ridurre la velocità del processo di misura"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "43-8",
+      "chapterId": 43,
+      "number": 8,
+      "text": "Un vantaggio dell'utilizzo di blocchi di Sample and Hold prima di un multiplexer è:",
+      "options": [
+        "la riduzione del costo di conversione analogico-digitale",
+        "l'aumento della memoria necessaria per ciascun canale",
+        "la possibilità di campionare simultaneamente più segnali",
+        "l'eliminazione completa dell'errore di misura"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "43-9",
+      "chapterId": 43,
+      "number": 9,
+      "text": "Un limite nell'uso di un multiplexer nei sistemi di misura è dato:",
+      "options": [
+        "dal ritardo tra i canali (interchannel delay) che altera la sincronizzazione temporale",
+        "dall'aumento di potenza richiesta per il campionamento simultaneo",
+        "dalla riduzione della velocità di trasmissione dei dati",
+        "dall'assenza di un amplificatore dedicato"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "43-10",
+      "chapterId": 43,
+      "number": 10,
+      "text": "Gli smart sensors nei sistemi di misura integrano:",
+      "options": [
+        "solo la rilevazione delle grandezze fisiche",
+        "rilevamento, elaborazione e comunicazione dei dati",
+        "esclusivamente la trasmissione dei dati",
+        "funzioni di elaborazione avanzata senza rilevamento"
+      ],
+      "correctIndex": 1,
       "note": ""
     }
   ]
