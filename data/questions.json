@@ -1,6 +1,6 @@
 {
-  "version": "76bbf3a1bb2bb698",
-  "fetchedAt": "2026-12-03T12:19:40.467Z",
+  "version": "5d9e2f37b9638991",
+  "fetchedAt": "2026-12-04T18:46:05.154Z",
   "source": {
     "spreadsheetId": "1XmlmuLpJLPI6fA3J1K5GrW1TvbCxM5N3w6Ijs2ekg90",
     "sheetId": 0,
@@ -355,9 +355,9 @@
     {
       "id": 44,
       "title": "Sistemi di acquisizione dati",
-      "questionCount": 0,
-      "available": false,
-      "status": "empty",
+      "questionCount": 10,
+      "available": true,
+      "status": "ready",
       "issues": []
     },
     {
@@ -6388,6 +6388,146 @@
         "funzioni di elaborazione avanzata senza rilevamento"
       ],
       "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "44-1",
+      "chapterId": 44,
+      "number": 1,
+      "text": "Il condizionamento del segnale di misura ha lo scopo di:",
+      "options": [
+        "aumentare la frequenza di campionamento",
+        "adattare il segnale elettrico alle dinamiche della scheda di acquisizione",
+        "ridurre il numero di canali acquisiti",
+        "generare segnali digitali"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "44-2",
+      "chapterId": 44,
+      "number": 2,
+      "text": "La scheda DAQ è utilizzata per:",
+      "options": [
+        "amplificare i segnali analogici",
+        "campionare e convertire segnali analogici in segnali digitali",
+        "convertire segnali digitali in analogici",
+        "generare segnali analogici di controllo"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "44-3",
+      "chapterId": 44,
+      "number": 3,
+      "text": "Il multiplexer in un sistema DAQ permette di:",
+      "options": [
+        "ridurre la velocità di campionamento",
+        "ridurre il rumore sui canali acquisiti",
+        "acquisire più segnali analogici utilizzando un singolo convertitore ADC",
+        "sincronizzare segnali digitali"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "44-4",
+      "chapterId": 44,
+      "number": 4,
+      "text": "La modalità di acquisizione differenziale consente di:",
+      "options": [
+        "ridurre i disturbi di modo comune rispetto alla configurazione single-ended",
+        "aumentare il numero di segnali acquisiti",
+        "migliorare la risoluzione dell'ADC",
+        "generare segnali di riferimento"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "44-5",
+      "chapterId": 44,
+      "number": 5,
+      "text": "L'amplificatore per strumentazione nella scheda DAQ ha la funzione di:",
+      "options": [
+        "aumentare la risoluzione del segnale digitale",
+        "sincronizzare i segnali digitali con l'ingresso analogico",
+        "ridurre il rumore nel segnale acquisito",
+        "adattare l'ampiezza del segnale all'ADC"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "44-6",
+      "chapterId": 44,
+      "number": 6,
+      "text": "Il blocco di campionamento e conversione (SH+ADC) in un sistema DAQ è utilizzato per:",
+      "options": [
+        "amplificare il segnale d'ingresso",
+        "filtrare il segnale digitale",
+        "trasformare il segnale analogico in digitale",
+        "sincronizzare i segnali acquisiti"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "44-7",
+      "chapterId": 44,
+      "number": 7,
+      "text": "Il registro FIFO (First-In First-Out) viene utilizzato per:",
+      "options": [
+        "amplificare i segnali digitali",
+        "ridurre la frequenza di campionamento",
+        "sincronizzare il segnale con l'uscita analogica",
+        "memorizzare temporaneamente i dati acquisiti prima della trasmissione"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "44-8",
+      "chapterId": 44,
+      "number": 8,
+      "text": "La modalità di trasferimento dati DMA permette di:",
+      "options": [
+        "sincronizzare i segnali digitali",
+        "inviare i dati direttamente alla memoria del PC senza sovraccaricare il processore",
+        "aumentare la risoluzione del segnale acquisito",
+        "ridurre il rumore nei dati acquisiti"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "44-9",
+      "chapterId": 44,
+      "number": 9,
+      "text": "Le linee digitali in una scheda DAQ possono essere utilizzate per:",
+      "options": [
+        "amplificare segnali digitali",
+        "generare segnali analogici di controllo",
+        "leggere o generare segnali digitali provenienti da sensori o strumenti",
+        "aumentare la risoluzione dell'ADC"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "44-10",
+      "chapterId": 44,
+      "number": 10,
+      "text": "La configurazione single-ended è preferibile quando:",
+      "options": [
+        "i segnali d'ingresso sono relativamente grandi e riferiti a una massa comune",
+        "è necessario ridurre i disturbi di modo comune",
+        "il segnale deve essere amplificato",
+        "i segnali acquisiti devono essere sincronizzati"
+      ],
+      "correctIndex": 0,
       "note": ""
     }
   ]
