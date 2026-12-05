@@ -1,6 +1,153 @@
 {
   "quizzes": [
     {
+      "date": "2026-12-05",
+      "createdAt": "2026-12-05T18:39:02.454Z",
+      "datasetVersion": "5d9e2f37b9638991",
+      "questions": [
+        {
+          "id": "16-5",
+          "chapterId": 16,
+          "number": 5,
+          "text": "Le configurazioni possibili per il metodo voltamperometrico includono:",
+          "options": [
+            "configurazione a ponte e configurazione a stella",
+            "configurazione a cortocircuito e configurazione a derivazione",
+            "configurazione con voltmetro a monte e configurazione con voltmetro a valle",
+            "configurazione con resistore a monte e configurazione con amperometro a valle"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "37-10",
+          "chapterId": 37,
+          "number": 10,
+          "text": "Un valore del fattore di smorzamento ζ maggiore o uguale a 1 implica:",
+          "options": [
+            "instabilità del sistema e oscillazioni crescenti",
+            "assenza di oscillazioni e comportamento sovrasmorzato",
+            "presenza di un'anomalia alle basse frequenze",
+            "comportamento critico del sistema con massima energia dissipata"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "17-10",
+          "chapterId": 17,
+          "number": 10,
+          "text": "Nella realtà, il valore finale della resistenza si ottiene mediante:",
+          "options": [
+            "somma delle resistenze",
+            "interpolazione lineare dei due valori positivi e negativi ottenuti intorno allo zero",
+            "misurazione diretta",
+            "calibrazione manuale"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "17-4",
+          "chapterId": 17,
+          "number": 4,
+          "text": "Il valore della resistenza incognita in un ponte di Wheatstone viene determinato:",
+          "options": [
+            "dal valore della tensione",
+            "dal valore della corrente",
+            "nelle condizioni di bilanciamento del ponte",
+            "dalla frequenza del segnale"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "35-8",
+          "chapterId": 35,
+          "number": 8,
+          "text": "La finestratura dei segnali campionati viene applicata per:",
+          "options": [
+            "aumentare la frequenza di campionamento",
+            "eliminare le componenti a bassa frequenza",
+            "amplificare il segnale",
+            "ridurre gli effetti del leakage spettrale"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "14-3",
+          "chapterId": 14,
+          "number": 3,
+          "text": "La tecnica di misura in cui una delle sonde è collegata alla massa del circuito è:",
+          "options": [
+            "misura floating",
+            "misura contromassa",
+            "misura a quattro fili",
+            "misura a due fili"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "3-5",
+          "chapterId": 3,
+          "number": 5,
+          "text": "La sensibilità di uno strumento di misura è definita come:",
+          "options": [
+            "capacità di risolvere stati diversi del misurando",
+            "rapporto tra variazione della grandezza di uscita e di ingresso",
+            "grado di concordanza tra valore misurato e valore vero",
+            "stima quantitativa del livello di non conoscenza del misurando"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "18-2",
+          "chapterId": 18,
+          "number": 2,
+          "text": "Le resistenze non intenzionali presenti nei conduttori a causa della loro resistività intrinseca sono chiamate:",
+          "options": [
+            "resistenze di carico",
+            "resistenze di contatto",
+            "resistenze di dispersione",
+            "resistenze parassite dei cavi"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "43-6",
+          "chapterId": 43,
+          "number": 6,
+          "text": "L'introduzione di memorie condivise nei sistemi di misura consente:",
+          "options": [
+            "di aumentare il numero di componenti necessari per il sistema",
+            "di archiviare dati solo localmente",
+            "di semplificare i circuiti di alimentazione",
+            "di centralizzare l'archiviazione dei dati riducendo la necessità di memorie separate"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "8-7",
+          "chapterId": 8,
+          "number": 7,
+          "text": "Il range del dataset osservato viene definito come:",
+          "options": [
+            "differenza tra la media e la deviazione standard",
+            "differenza tra il valore massimo e il valore minimo dei valori osservati",
+            "somma delle frequenze osservate",
+            "somma delle frequenze attese"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "createdAt": "2026-12-04T18:46:05.331Z",
       "datasetVersion": "5d9e2f37b9638991",
