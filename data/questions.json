@@ -1,6 +1,6 @@
 {
-  "version": "5d9e2f37b9638991",
-  "fetchedAt": "2026-12-05T18:39:02.303Z",
+  "version": "f311fb1ff311b0a3",
+  "fetchedAt": "2026-12-06T18:34:07.895Z",
   "source": {
     "spreadsheetId": "1XmlmuLpJLPI6fA3J1K5GrW1TvbCxM5N3w6Ijs2ekg90",
     "sheetId": 0,
@@ -363,9 +363,9 @@
     {
       "id": 45,
       "title": "Rappresentazione dei risultati di misura",
-      "questionCount": 0,
-      "available": false,
-      "status": "empty",
+      "questionCount": 10,
+      "available": true,
+      "status": "ready",
       "issues": []
     }
   ],
@@ -6528,6 +6528,146 @@
         "i segnali acquisiti devono essere sincronizzati"
       ],
       "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "45-1",
+      "chapterId": 45,
+      "number": 1,
+      "text": "La rappresentazione grafica dei dati sperimentali viene utilizzata per:",
+      "options": [
+        "migliorare la precisione delle misure",
+        "visualizzare le relazioni tra variabili misurate",
+        "eliminare le incertezze associate ai valori misurati",
+        "eliminare le attenuazioni dei segnali associate ai valori misurati"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "45-2",
+      "chapterId": 45,
+      "number": 2,
+      "text": "La scelta della scala sugli assi cartesiani consente di:",
+      "options": [
+        "rappresentare in modo chiaro i dati significativi nello spazio disponibile",
+        "ridurre il numero di punti di misura necessari",
+        "migliorare l'accuracy della misura",
+        "aumentare la complessità del grafico"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "45-3",
+      "chapterId": 45,
+      "number": 3,
+      "text": "Una curva interpolatrice può essere utilizzata per:",
+      "options": [
+        "visualizzare un andamento continuo tra i punti di misura",
+        "eliminare i dati sperimentali",
+        "aumentare il numero di misurazioni richieste",
+        "rappresentare solo variabili discrete"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "45-4",
+      "chapterId": 45,
+      "number": 4,
+      "text": "Le barre d'errore nei grafici rappresentano:",
+      "options": [
+        "la media dei dati raccolti",
+        "una riduzione dell'errore di misura",
+        "solo variazioni positive dei dati",
+        "l'incertezza associata ai valori misurati"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "45-5",
+      "chapterId": 45,
+      "number": 5,
+      "text": "Le rappresentazioni polari sono adatte per:",
+      "options": [
+        "qualsiasi grandezza misurata su assi cartesiani",
+        "l'analisi di fenomeni esclusivamente lineari",
+        "dati che variano in funzione di un angolo",
+        "valori noti senza incertezza"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "45-6",
+      "chapterId": 45,
+      "number": 6,
+      "text": "La scala logaritmica è particolarmente utile quando:",
+      "options": [
+        "la precisione è massima per tutti i dati",
+        "le variabili si estendono su ampi intervalli di valori",
+        "solo valori positivi devono essere rappresentati",
+        "è necessario ridurre il numero di punti"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "45-7",
+      "chapterId": 45,
+      "number": 7,
+      "text": "Una colormap rappresenta dati attraverso:",
+      "options": [
+        "una scala di colori per evidenziare variazioni del dato misurato",
+        "segmenti lineari tra coppie di punti",
+        "una serie di simboli per ogni punto di misura",
+        "livelli di grigio per differenziare solo valori bassi e alti"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "45-8",
+      "chapterId": 45,
+      "number": 8,
+      "text": "Le rappresentazioni su scale di colore facilitano:",
+      "options": [
+        "il calcolo di valori medi senza incertezze",
+        "la comprensione di dati complessi visualizzando tendenze e variazioni",
+        "la riduzione del numero di dati acquisiti",
+        "la rappresentazione esclusiva di variabili continue"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "45-9",
+      "chapterId": 45,
+      "number": 9,
+      "text": "n un diagramma semilogaritmico, la scala lineare viene applicata a:",
+      "options": [
+        "entrambe le variabili",
+        "solo la variabile indipendente",
+        "una delle due variabili, mentre l'altra è in logaritmo",
+        "solo la variabile dipendente"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "45-10",
+      "chapterId": 45,
+      "number": 10,
+      "text": "Un diagramma cartesiano con ascisse e ordinate rappresenta:",
+      "options": [
+        "solo le variazioni della variabile dipendente",
+        "entrambe le variabili indipendenti",
+        "le variabili senza unità di misura",
+        "la variabile indipendente sull'asse X e la dipendente sull'asse Y"
+      ],
+      "correctIndex": 3,
       "note": ""
     }
   ]

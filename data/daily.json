@@ -1,6 +1,153 @@
 {
   "quizzes": [
     {
+      "date": "2026-12-06",
+      "createdAt": "2026-12-06T18:34:08.033Z",
+      "datasetVersion": "f311fb1ff311b0a3",
+      "questions": [
+        {
+          "id": "17-9",
+          "chapterId": 17,
+          "number": 9,
+          "text": "La condizione ideale da raggiungere durante la misura con il ponte di Wheatstone è:",
+          "options": [
+            "equilibrio con minima tensione e minima sensibilità",
+            "sbilanciamento con massima tensione e minima sensibilità",
+            "sbilanciamento con minima tensione e massima sensibilità",
+            "equilibrio con massima tensione e massima sensibilità"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "36-8",
+          "chapterId": 36,
+          "number": 8,
+          "text": "In un FFT analyzer, il blocco di moltiplicazione del segnale analizzato per una cosinusoide agisce come:",
+          "options": [
+            "un traslatore di frequenza (mixer digitale)",
+            "un amplificatore di segnale",
+            "un filtro passa-basso",
+            "un convertitore A/D"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "1-3",
+          "chapterId": 1,
+          "number": 3,
+          "text": "La metrologia legale ha lo scopo di:",
+          "options": [
+            "verificare che gli strumenti di misura commerciali rispondano ai requisiti legali",
+            "realizzare i campioni primari delle unità di misur",
+            "verificare i parametri di interesse scientifico",
+            "monitorare i livelli di inquinamento"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "38-10",
+          "chapterId": 38,
+          "number": 10,
+          "text": "La disposizione degli estensimetri in una cella di carico ha lo scopo di:",
+          "options": [
+            "misurare solo la deformazione longitudinale",
+            "aumentare la sensibilità ignorando le deformazioni trasversali",
+            "posizionare sensori casualmente per coprire tutta la superficie",
+            "rilevare deformazioni longitudinali e trasversali per aumentare precisione e linearità"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "36-5",
+          "chapterId": 36,
+          "number": 5,
+          "text": "Per ottenere un miglioramento della risoluzione spettrale, nell'analisi FFT, è consigliabile:",
+          "options": [
+            "aumentare l'ampiezza del segnale",
+            "utilizzare un filtro passa-basso",
+            "ridurre il numero di punti acquisiti",
+            "ridurre la frequenza di campionamento"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "39-8",
+          "chapterId": 39,
+          "number": 8,
+          "text": "Nel ponte di Wheatstone con un solo estensimetro in un ramo e k=1, la tensione di uscita per piccole deformazioni ϵ è approssimabile a:",
+          "options": [
+            "V⋅Gϵ",
+            "(V/2)⋅Gϵ",
+            "(V/4)⋅Gϵ",
+            "(V/8)⋅Gϵ"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "7-1",
+          "chapterId": 7,
+          "number": 1,
+          "text": "La media aritmetica è definita come:",
+          "options": [
+            "il valore più frequente in un dataset",
+            "il valore centrale in un dataset ordinato",
+            "la somma di tutti i valori divisa per il numero totale di osservazioni",
+            "la differenza tra il massimo e il minimo dei valori"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "11-9",
+          "chapterId": 11,
+          "number": 9,
+          "text": "Il massimo errore che lo strumento può commettere viene indicato come:",
+          "options": [
+            "risoluzione",
+            "accuratezza",
+            "sensibilità",
+            "stabilità"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "6-2",
+          "chapterId": 6,
+          "number": 2,
+          "text": "In una distribuzione triangolare simmetrica, la probabilità massima si trova:",
+          "options": [
+            "alle estremità dell'intervallo",
+            "al centro dell'intervallo",
+            "a un terzo dell'intervallo",
+            "a metà dell'intervallo"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "27-2",
+          "chapterId": 27,
+          "number": 2,
+          "text": "La risoluzione della misura di periodo per un contatore numerico dipende da:",
+          "options": [
+            "la frequenza del segnale di ingresso",
+            "la risoluzione del clock del contatore",
+            "l'ampiezza del segnale",
+            "il tipo di rilevatore di zero utilizzato"
+          ],
+          "correctIndex": 1,
+          "note": "da vedere bene"
+        }
+      ]
+    },
+    {
       "date": "2026-12-05",
       "createdAt": "2026-12-05T18:39:02.454Z",
       "datasetVersion": "5d9e2f37b9638991",
