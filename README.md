@@ -4,7 +4,7 @@ PWA per lo studio dell’esame, con interfaccia azzurra e blu, domande provenien
 
 ## Stato attuale
 
-Importazione iniziale verificata: 190 domande valide, capitoli 1–19 completi; capitoli 20–45 ancora vuoti. Il numero disponibile cresce con il foglio. Il catalogo completo mantiene visibili i capitoli non ancora pronti.
+Il programma comprende 45 capitoli e una sezione Bonus che cresce con il foglio. Il catalogo completo mantiene visibili i capitoli non ancora pronti; la sezione Bonus è disponibile dalla prima domanda valida.
 
 [Apri la PWA](https://alemarra89.github.io/elaborazione-segnali/) · [Repository](https://github.com/alemarra89/elaborazione-segnali)
 
@@ -110,7 +110,9 @@ L’importatore legge il foglio e genera `data/questions.json`, conservando test
 
 Il catalogo `data/chapters.json` conserva i 45 titoli forniti dall’utente, anche per i capitoli non ancora popolati. Un capitolo entra nel set dei quiz solo quando ha esattamente 10 domande complete e valide. Gli altri restano nel catalogo come `empty` o `incomplete`, con `available: false`. Le righe con soltanto il numero del capitolo sono segnaposti. La risposta esatta deve corrispondere, dopo la rimozione degli spazi esterni, a una sola delle quattro opzioni. Il controllo è strutturale e non corregge i contenuti didattici.
 
-Intestazioni inattese, capitoli sconosciuti, più di 10 righe in un capitolo o problemi di accesso interrompono l’importazione prima della sostituzione del dataset. Un risultato completamente vuoto non sovrascrive il dataset precedente. Gli identificativi usano capitolo e posizione nel capitolo: preservare l’ordine delle righe quando si aggiungono contenuti. Se servirà riordinare le domande, introdurre prima un identificativo stabile nel foglio.
+Intestazioni inattese, capitoli sconosciuti diversi da `bonus`, più di 10 righe in un capitolo numerato o problemi di accesso interrompono l’importazione prima della sostituzione del dataset. Un risultato completamente vuoto non sovrascrive il dataset precedente. Gli identificativi usano capitolo e posizione nel capitolo: preservare l’ordine delle righe quando si aggiungono contenuti. Se servirà riordinare le domande, introdurre prima un identificativo stabile nel foglio.
+
+Le righe con capitolo `bonus` (anche con maiuscole o spazi esterni) alimentano una sezione **Bonus** separata dai 45 capitoli. La sezione è disponibile dalla prima domanda valida e può crescere senza il limite di dieci righe. Le domande incomplete o con risposta ambigua sono segnalate nei log e rimangono escluse, senza bloccare le altre domande Bonus. La consultazione mostra tutte le domande valide; ogni quiz Bonus estrae al massimo dieci domande senza duplicati, oppure tutte quelle disponibili se sono meno di dieci. Le domande Bonus valide partecipano anche alle simulazioni e ai nuovi quiz giornalieri. I quiz giornalieri già archiviati rimangono invariati. I progressi dei 45 capitoli non includono la sezione Bonus.
 
 ## Funzionalità
 

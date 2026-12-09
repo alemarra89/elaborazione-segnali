@@ -8,6 +8,47 @@ const source = rows=>({rows:[[],header,...rows],fetchedAt:'2026-11-05T10:00:00Z'
 const question = (chapter,number)=>[String(chapter),`Domanda ${number}`,'A','B','C','D','C',''];
 const ten = Array.from({length:10},(_,i)=>question(1,i+1));
 
+test('Bonus è disponibile dalla prima domanda valida',()=>{
+  const result=importQuestions(source([question('bonus',1)]),catalog);
+  const bonus=result.chapters.find(c=>c.id==='bonus');
+  assert.deepEqual([bonus.title,bonus.questionCount,bonus.available,bonus.status],['Bonus',1,true,'ready']);
+  assert.equal(result.questions[0].id,'bonus-1');
+  assert.equal(result.questions[0].chapterId,'bonus');
+  assert.equal(result.chapters[0].available,false);
+});
+
+test('Bonus cresce oltre dieci domande e accetta maiuscole e spazi',()=>{
+  const rows=Array.from({length:35},(_,i)=>question(i%2?' BONUS ':'bonus',i+1));
+  const result=importQuestions(source([...ten,...rows]),catalog);
+  assert.equal(result.questions.length,45);
+  assert.equal(result.chapters.find(c=>c.id==='bonus').questionCount,35);
+  assert.deepEqual(result.questions.slice(0,10),importQuestions(source(ten),catalog).questions);
+  assert.equal(result.questions.at(-1).id,'bonus-35');
+});
+
+test('Le bozze Bonus non escludono le domande valide e mantengono le posizioni',()=>{
+  const rows=[question('bonus',1),['bonus'],['bonus','Bozza','A','B','C','C','C'],question('bonus',4)];
+  const draft=importQuestions(source([...ten,...rows]),catalog);
+  const bonus=draft.chapters.find(c=>c.id==='bonus');
+  assert.equal(bonus.available,true);
+  assert.equal(bonus.issues.length,1);
+  assert.equal(bonus.issues[0].row,15);
+  assert.deepEqual(draft.questions.filter(q=>q.chapterId==='bonus').map(q=>q.id),['bonus-1','bonus-4']);
+  rows[1]=question('bonus',2);
+  rows[2]=question('bonus',3);
+  const complete=importQuestions(source([...ten,...rows,question('bonus',5)]),catalog);
+  assert.equal(complete.chapters.find(c=>c.id==='bonus').questionCount,5);
+  assert.deepEqual(complete.questions.find(q=>q.id==='bonus-4'),draft.questions.find(q=>q.id==='bonus-4'));
+});
+
+test('Bonus senza domande valide resta disabilitato senza bloccare i capitoli',()=>{
+  for(const rows of [[],[['bonus']],[['bonus','Bozza']]]){
+    const result=importQuestions(source([...ten,...rows]),catalog);
+    assert.equal(result.questions.length,10);
+    assert.equal(result.chapters.find(c=>c.id==='bonus').available,false);
+  }
+});
+
 test('Un capitolo completo è disponibile, uno vuoto rimane visibile e disabilitato',()=>{
   const result = importQuestions(source([...ten,...Array.from({length:10},()=>['2'])]),catalog);
   assert.equal(result.questions.length,10);

@@ -1,9 +1,32 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {sample,makeSession,remaining,finish,mistakeQuestions,matches,dateInRome,dailyIsDue,dailyState,streak} from '../src/quiz.js';
+import {sample,makeSession,remaining,finish,mistakeQuestions,matches,dateInRome,dailyIsDue,dailyState,streak,parseChapterId,chapterQuizQuestions} from '../src/quiz.js';
 import {addDailyQuiz} from '../scripts/generate-daily.mjs';
 const questions=Array.from({length:40},(_,i)=>({id:`1-${i+1}`,chapterId:1,number:i+1,text:`Incertezza dell’unità ${i+1}`,options:['a','b','c','d'],correctIndex:2,note:''}));
 const session=(mode='chapter',now=0)=>makeSession(mode,questions.slice(0,10),{now,id:'test'});
+
+test('I percorsi Bonus e numerici conservano il tipo del capitolo',()=>{
+  assert.equal(parseChapterId(' BONUS '),'bonus');
+  assert.equal(parseChapterId('1'),1);
+  assert.equal(parseChapterId(45),45);
+  assert.ok(Number.isNaN(parseChapterId('altro')));
+});
+
+test('Il quiz Bonus usa fino a dieci domande anche quando la raccolta cresce',()=>{
+  for(const count of [1,9,10,35]){
+    const bonus=questions.slice(0,count).map((q,i)=>({...q,id:`bonus-${i+1}`,chapterId:'bonus'}));
+    const pool=[...questions,...bonus],original=structuredClone(pool);
+    const draw=chapterQuizQuestions(pool,parseChapterId('bonus'));
+    assert.equal(draw.length,Math.min(count,10));
+    assert.equal(new Set(draw.map(q=>q.id)).size,draw.length);
+    assert.ok(draw.every(q=>q.chapterId==='bonus'));
+    assert.deepEqual(pool,original);
+    const quiz=makeSession('chapter',draw,{chapterId:'bonus',id:'bonus-test'});
+    quiz.answers=Object.fromEntries(draw.map(q=>[q.id,q.correctIndex]));
+    assert.equal(finish(quiz).correct,draw.length);
+  }
+  assert.deepEqual(chapterQuizQuestions(questions,1),questions);
+});
 
 test('Estrazione senza duplicati e senza modificare il set di origine',()=>{
   const original=structuredClone(questions),draw=sample(questions,30);

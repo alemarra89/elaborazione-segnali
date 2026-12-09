@@ -1,4 +1,9 @@
 export const normalize = value => String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('it').replace(/[’‘]/g,"'").replace(/\s+/g,' ').trim();
+export const parseChapterId = value => String(value ?? '').trim().toLowerCase()==='bonus' ? 'bonus' : Number(String(value ?? '').trim());
+export function chapterQuizQuestions(questions,chapterId){
+  const pool=questions.filter(q=>q.chapterId===chapterId);
+  return chapterId==='bonus'?sample(pool,10):pool;
+}
 export const matches = (question,search) => normalize(search).split(' ').every(term=>normalize([question.text,...question.options].join(' ')).includes(term));
 export function sample(items,count,random=Math.random) {
   const pool=[...items];
