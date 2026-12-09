@@ -1,6 +1,6 @@
 {
-  "version": "f311fb1ff311b0a3",
-  "fetchedAt": "2026-12-06T18:34:07.895Z",
+  "version": "f2f0cebc30dc4e4a",
+  "fetchedAt": "2026-12-09T19:54:49.806Z",
   "source": {
     "spreadsheetId": "1XmlmuLpJLPI6fA3J1K5GrW1TvbCxM5N3w6Ijs2ekg90",
     "sheetId": 0,
@@ -364,6 +364,14 @@
       "id": 45,
       "title": "Rappresentazione dei risultati di misura",
       "questionCount": 10,
+      "available": true,
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "bonus",
+      "title": "Bonus",
+      "questionCount": 11,
       "available": true,
       "status": "ready",
       "issues": []
@@ -6668,6 +6676,160 @@
         "la variabile indipendente sull'asse X e la dipendente sull'asse Y"
       ],
       "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "bonus-1",
+      "chapterId": "bonus",
+      "number": 1,
+      "text": "Il metodo a ponte con un solo elemento variabile è sensibile a:",
+      "options": [
+        "cambiamenti nella frequenza del segnale",
+        "alla frequenza di risonanza",
+        "variazioni nella resistenza del trasduttore",
+        "l\u0019 umidità ambientale"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "bonus-2",
+      "chapterId": "bonus",
+      "number": 2,
+      "text": "La funzione di un sensore LVDT (Linear Variable Differential Transformer) è basata su:",
+      "options": [
+        "la variazione della capacità tra due piastre",
+        "la resistenza di un filo conduttore",
+        "l'interazione con campi elettrici",
+        "la variazione della mutua induttanza tra gli avvolgimenti"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "bonus-3",
+      "chapterId": "bonus",
+      "number": 3,
+      "text": "Il principio di funzionamento dei sensori induttivi si basa su:",
+      "options": [
+        "l'interazione con campi elettrici",
+        "la variazione di induttanza in presenza di un oggetto metallico",
+        "la variazione di resistenza",
+        "l'effetto piezoelettrico"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "bonus-4",
+      "chapterId": "bonus",
+      "number": 4,
+      "text": "L'effetto Peltier si manifesta quando:",
+      "options": [
+        "due materiali diversi vengono esposti a un campo magnetico",
+        "una corrente elettrica attraversa una giunzione tra due materiali diversi, generando calore o raffreddamento",
+        "la tensione viene aumentata in un circuito",
+        "il calore viene trasmesso attraverso la convezione"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "bonus-5",
+      "chapterId": "bonus",
+      "number": 5,
+      "text": "Le pinze amperometriche che utilizzano l\u0019 effetto Hall misurano:",
+      "options": [
+        "la resistenza del conduttore",
+        "la temperatura del circuito",
+        "la potenza del segnale elettrico",
+        "la corrente attraverso la rilevazione del campo magnetico indotto"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "bonus-6",
+      "chapterId": "bonus",
+      "number": 6,
+      "text": "Nei circuiti di condizionamento, la configurazione push-pull permette di:",
+      "options": [
+        "ridurre il consumo energetico",
+        "far lavorare i sensori in modo complementare per generare segnali in opposizione di fase",
+        "convertire segnali digitali in analogici",
+        "amplificare la tensione in ingresso"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "bonus-7",
+      "chapterId": "bonus",
+      "number": 7,
+      "text": "I sensori piezoelettrici possono essere utilizzati per misurare:",
+      "options": [
+        "la temperatura",
+        "il flusso d\u0019 aria",
+        "forze applicate e vibrazioni",
+        "la resistenza elettrica"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "bonus-8",
+      "chapterId": "bonus",
+      "number": 8,
+      "text": "Una delle ragioni principali per cui i sensori resistivi sono utilizzati è:",
+      "options": [
+        "la loro capacità di amplificare segnali elettrici",
+        "la loro versatilità nel rilevare diverse grandezze fisiche",
+        "il loro alto costo di produzione",
+        "la necessità di basse temperature operative"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "bonus-9",
+      "chapterId": "bonus",
+      "number": 9,
+      "text": "Il montaggio push-pull a mezzo ponte migliora la sensibilità perché:",
+      "options": [
+        "le variazioni opposte dei sensori si sommano",
+        "la tensione viene raddoppiata",
+        "l\u0019 uscita è amplificata da un solo sensore",
+        "elimina il rumore del segnale"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "bonus-10",
+      "chapterId": "bonus",
+      "number": 10,
+      "text": "La capacità di un sensore capacitivo a facce piane dipende da:",
+      "options": [
+        "la temperatura ambientale",
+        "la distanza tra le facce e la costante dielettrica del materiale",
+        "la lunghezza del filo conduttore",
+        "la pressione dell'aria"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "bonus-11",
+      "chapterId": "bonus",
+      "number": 11,
+      "text": "La tensione di Hall è proporzionale a:",
+      "options": [
+        "la temperatura del conduttore",
+        "l'intensità del campo magnetico applicato",
+        "la pressione applicata al materiale",
+        "la variazione di resistenza del materiale"
+      ],
+      "correctIndex": 1,
       "note": ""
     }
   ]
