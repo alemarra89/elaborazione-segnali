@@ -1,6 +1,6 @@
 {
-  "version": "f2f0cebc30dc4e4a",
-  "fetchedAt": "2026-12-09T19:54:49.806Z",
+  "version": "34de5f830af7e9dd",
+  "fetchedAt": "2026-12-16T19:48:01.225Z",
   "source": {
     "spreadsheetId": "1XmlmuLpJLPI6fA3J1K5GrW1TvbCxM5N3w6Ijs2ekg90",
     "sheetId": 0,
@@ -371,7 +371,7 @@
     {
       "id": "bonus",
       "title": "Bonus",
-      "questionCount": 11,
+      "questionCount": 16,
       "available": true,
       "status": "ready",
       "issues": []
@@ -6828,6 +6828,76 @@
         "l'intensità del campo magnetico applicato",
         "la pressione applicata al materiale",
         "la variazione di resistenza del materiale"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "bonus-12",
+      "chapterId": "bonus",
+      "number": 12,
+      "text": "I sensori a grande variazione di resistenza, come i potenziometri, sono adatti per:",
+      "options": [
+        "il controllo del flusso di tensione",
+        "la trasmissione di segnali digitali",
+        "rilevare ampie variazioni ambientali",
+        "il controllo del flusso di corrente"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "bonus-13",
+      "chapterId": "bonus",
+      "number": 13,
+      "text": "La funzione di conversione di un sensore viene utilizzata per descrivere:",
+      "options": [
+        "come il segnale misurato d'ingresso viene trasformato in un segnale d'uscita",
+        "la potenza massima del sensore",
+        "la risposta del sensore a variazioni di temperatura",
+        "l\u0019 energia assorbita dal trasduttore"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "bonus-14",
+      "chapterId": "bonus",
+      "number": 14,
+      "text": "L'isteresi di un sensore è definita come:",
+      "options": [
+        "la differenza tra i valori di uscita quando il misurando è crescente e decrescente",
+        "la variazione massima della frequenza",
+        "l'errore causato dalla temperatura",
+        "la capacità del sensore di rispondere rapidamente"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "bonus-15",
+      "chapterId": "bonus",
+      "number": 15,
+      "text": "Le condizioni operative di riferimento per un sensore si riferiscono a:",
+      "options": [
+        "la temperatura operativa massima",
+        "il livello di potenza assorbita",
+        "la tensione d'ingresso nominale",
+        "l\u0019 insieme delle fasce di valori delle grandezze di influenza in cui sono valide le specifiche metrologiche"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "bonus-16",
+      "chapterId": "bonus",
+      "number": 16,
+      "text": "Le funzioni di influenza per un sensore descrivono come:",
+      "options": [
+        "il sensore amplifica il segnale in ingresso",
+        "una grandezza di influenza agisce su una caratteristica metrologica",
+        "la tensione viene convertita in corrente",
+        "il segnale viene campionato"
       ],
       "correctIndex": 1,
       "note": ""

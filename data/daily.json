@@ -1,6 +1,153 @@
 {
   "quizzes": [
     {
+      "date": "2026-12-16",
+      "createdAt": "2026-12-16T19:48:01.351Z",
+      "datasetVersion": "34de5f830af7e9dd",
+      "questions": [
+        {
+          "id": "43-2",
+          "chapterId": 43,
+          "number": 2,
+          "text": "Il nodo di misura include:",
+          "options": [
+            "sensori, trasduttori, condizionamento del segnale e interfacce di comunicazione",
+            "solo i sensori di rilevamento",
+            "un sistema di misura non collegato ad altri dispositivi",
+            "un trasduttore senza alcuna unità di elaborazione"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "1-5",
+          "chapterId": 1,
+          "number": 5,
+          "text": "Il misurando rappresenta:",
+          "options": [
+            "il dispositivo che consente di eseguire la misurazione",
+            "la grandezza sottoposta a misurazione",
+            "la modalità con cui si esegue il confronto tra misurando e campione di riferimento",
+            "le condizioni al contorno durante la misurazione"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "1-1",
+          "chapterId": 1,
+          "number": 1,
+          "text": "L'obiettivo delle misurazioni nel settore commerciale è:",
+          "options": [
+            "conoscenza delle leggi fisiche",
+            "automazione dei processi",
+            "regolazione degli scambi commerciali",
+            "monitoraggio dei livelli di inquinamento"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "35-5",
+          "chapterId": 35,
+          "number": 5,
+          "text": "Per ottimizzare il processo di quantizzazione, il segnale deve:",
+          "options": [
+            "essere adattato alla dinamica del quantizzatore tramite amplificazione o attenuazione",
+            "essere campionato a una frequenza più alta",
+            "essere filtrato prima della trasformazione FFT",
+            "essere elaborato solo a basse frequenze"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "35-9",
+          "chapterId": 35,
+          "number": 9,
+          "text": "Il buffer di memoria in un FFT analyzer è tipicamente modellata come:",
+          "options": [
+            "lineare con gestione LIFO (Last In First Out)",
+            "non volatile",
+            "circolare con gestione FIFO (First In First Out)",
+            "espandibile automaticamente"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "14-6",
+          "chapterId": 14,
+          "number": 6,
+          "text": "Il collegamento necessario per misurare la tensione con un multimetro digitale è:",
+          "options": [
+            "in serie",
+            "in parallelo",
+            "in derivazione",
+            "a triangolo"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "11-4",
+          "chapterId": 11,
+          "number": 4,
+          "text": "a capacità di un dispositivo di misura di conservare inalterate le sue caratteristiche nel tempo è definita:",
+          "options": [
+            "accuratezza",
+            "ripetibilità",
+            "risoluzione",
+            "stabilità"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "39-9",
+          "chapterId": 39,
+          "number": 9,
+          "text": "Rispetto alla configurazione con un solo estensimetro, un ponte con due estensimetri soggetti alla stessa deformazione:",
+          "options": [
+            "dimezza la sensibilità a causa della divisione della corrente",
+            "non modifica la sensibilità ma migliora la linearità",
+            "raddoppia la sensibilità",
+            "produce una tensione di uscita quadruplicata"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "9-5",
+          "chapterId": 9,
+          "number": 5,
+          "text": "L'incertezza che viene valutata mediante metodi di tipo A è calcolata usando:",
+          "options": [
+            "la deviazione standard corretta",
+            "la mediana",
+            "il valore massimo",
+            "il valore minimo"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "33-5",
+          "chapterId": 33,
+          "number": 5,
+          "text": "Per ridurre l'effetto della frequenza immagine  in un analizzatore di spettro a supereterodina, si utilizza:",
+          "options": [
+            "un amplificatore a larga banda",
+            "un oscillatore locale con frequenza variabile",
+            "un filtro passa-basso con frequenza di taglio adeguata",
+            "un filtro passa-alto"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "createdAt": "2026-12-09T19:54:49.979Z",
       "datasetVersion": "f2f0cebc30dc4e4a",
