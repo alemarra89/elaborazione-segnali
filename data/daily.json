@@ -1,6 +1,153 @@
 {
   "quizzes": [
     {
+      "date": "2026-12-17",
+      "createdAt": "2026-12-17T16:18:18.057Z",
+      "datasetVersion": "34de5f830af7e9dd",
+      "questions": [
+        {
+          "id": "19-6",
+          "chapterId": 19,
+          "number": 6,
+          "text": "L'invertitore permette di avere tre diverse condizioni di funzionamento, tra cui:",
+          "options": [
+            "circuito aperto, circuito chiuso con corrente diretta, circuito chiuso con corrente inversa",
+            "circuito aperto, circuito chiuso senza corrente, circuito chiuso con corrente costante",
+            "circuito chiuso con corrente alternata, circuito chiuso con corrente continua, circuito chiuso con corrente pulsata",
+            "circuito aperto, circuito chiuso con alta tensione, circuito chiuso con bassa tensione"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "11-2",
+          "chapterId": 11,
+          "number": 2,
+          "text": "Il campo di valori che il segnale d'uscita assume in corrispondenza del campo di misura è definito come:",
+          "options": [
+            "campo di taratura",
+            "campo di normale funzionamento dell'uscita",
+            "campo di calibrazione",
+            "campo di misura"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "20-9",
+          "chapterId": 20,
+          "number": 9,
+          "text": "Il numero di bit in un convertitore A/D rappresenta:",
+          "options": [
+            "la quantità di memoria necessaria per la conversione",
+            "la precisione della tensione di fondo scala",
+            "il numero di cifre binarie utilizzate per rappresentare il segnale convertito",
+            "il numero di componenti elettronici coinvolti nella conversione"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "26-9",
+          "chapterId": 26,
+          "number": 9,
+          "text": "Il blocco di visualizzazione in un contatore numerico converte i dati per:",
+          "options": [
+            "l'archiviazione su memoria esterna",
+            "la trasmissione a un computer",
+            "la visualizzazione su un display",
+            "l'analisi statistica"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "32-1",
+          "chapterId": 32,
+          "number": 1,
+          "text": "Gli analizzatori di spettro vengono utilizzati per:",
+          "options": [
+            "visualizzare un segnale nel dominio del tempo",
+            "analizzare un segnale nel dominio della frequenza",
+            "amplificare un segnale di bassa frequenza",
+            "ridurre il rumore di un segnale"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "24-8",
+          "chapterId": 24,
+          "number": 8,
+          "text": "Il controllo di fase in un generatore di segnale numerico consente di:",
+          "options": [
+            "generare segnali con fase variabile",
+            "generare segnali con frequenza fissa",
+            "generare segnali con ampiezza variabile",
+            "generare segnali con ampiezza fissa"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "5-2",
+          "chapterId": 5,
+          "number": 2,
+          "text": "La funzione di densità di probabilità (pdf) nel caso continuo è definita come:",
+          "options": [
+            "una funzione costante",
+            "una funzione che assegna probabilità a intervalli",
+            "una funzione che assegna probabilità a singoli punti",
+            "una funzione senza variazione"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "22-6",
+          "chapterId": 22,
+          "number": 6,
+          "text": "La risoluzione di un quantizzatore migliora se:",
+          "options": [
+            "aumenta il numero di livelli di quantizzazione",
+            "diminuisce il numero di bit",
+            "aumenta la tensione di fondo scala a parità di numero di bit",
+            "diminuisce la tensione di fondo scala"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "11-1",
+          "chapterId": 11,
+          "number": 1,
+          "text": "La funzione che lega l'uscita del sensore alla grandezza di influenza è chiamata:",
+          "options": [
+            "funzione di conversione",
+            "funzione di taratura",
+            "funzione di misura",
+            "funzione di calibrazione"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "21-7",
+          "chapterId": 21,
+          "number": 7,
+          "text": "Un filtro anti-aliasing reale è caratterizzato da:",
+          "options": [
+            "una banda di transizione con estensione non infinitesima",
+            "una banda di transizione infinita",
+            "una banda di transizione nulla",
+            "una banda passante variabile"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "createdAt": "2026-12-16T19:48:01.351Z",
       "datasetVersion": "34de5f830af7e9dd",
